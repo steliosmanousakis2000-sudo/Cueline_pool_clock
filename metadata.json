@@ -1,0 +1,6 @@
+{
+  "name": "CueLine",
+  "description": "Broadcast-grade pool shot clock with tournament audio, hands-free voice control, race-to tracking, and DataStore settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

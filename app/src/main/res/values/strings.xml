@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">CueLine</string>
+    <string name="header_title">CUELINE POOL CLOCK</string>
+    <string name="cd_cueline_logo">CueLine Pool Clock logo</string>
+    <string name="cd_about_button">About CueLine</string>
+    <string name="cd_mic_toggle">Toggle hands-free voice control</string>
+    <string name="cd_settings_button">Open settings</string>
+
+    <string name="status_ready">READY</string>
+    <string name="status_live">LIVE CLOCK</string>
+    <string name="status_paused">CLOCK PAUSED</string>
+    <string name="status_foul">FOUL</string>
+
+    <string name="mode_break_push">BREAK / PUSH</string>
+    <string name="mode_shot_clock">SHOT CLOCK</string>
+    <string name="mode_extension">EXTENSION</string>
+
+    <string name="btn_start">START</string>
+    <string name="btn_pause">PAUSE</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_next_shot_format">NEXT SHOT (%1$ds)</string>
+    <string name="btn_break_push">BREAK / PUSH</string>
+    <string name="btn_extension_format">EXTENSION (+%1$ds)</string>
+    <string name="btn_switch_turn">SWITCH TURN</string>
+    <string name="btn_new_rack">NEW RACK</string>
+    <string name="btn_end_match">END MATCH</string>
+
+    <string name="screen_always_on_active">Screen Always On: Active</string>
+    <string name="screen_always_on_off">Screen Always On: Off</string>
+
+    <string name="no_extension_left">NO EXTENSION LEFT</string>
+    <string name="time_foul_banner">TIME FOUL — BALL IN HAND</string>
+    <string name="ball_in_hand_next_format">%1$s UP NEXT • BALL IN HAND</string>
+
+    <string name="about_title">About CueLine Pool Clock</string>
+    <string name="about_body">Visit our webpage for more tools!</string>
+    <string name="about_url">https://cueline-pool.com</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="race_to_title">Race To Target</string>
+    <string name="race_to_hint">Enter target racks (blank disables limit)</string>
+    <string name="race_to_label">RACE TO</string>
+
+    <string name="settings_title">Tournament Settings</string>
+    <string name="promo_skip_in">Skip in %1$ds</string>
+    <string name="promo_skip_now">Skip Ad</string>
+    <string name="celebration_reset_match">RESET MATCH</string>
+</resources>
